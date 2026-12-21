@@ -141,7 +141,7 @@ tar:120,fb:95,cur:3000
 
 ## 编译方式
 
-1. 将 `user/infantry/` 下的 `.c/.h` 放入训练工程 `template/user/infantry/`；
+1. 将 user/infantry/ 下的 .c/.h 放入训练工程 template/user/infantry/；
 2. 在 Keil MDK 工程中把 `main.c / DBUS.c / Chassis.c / Motor.c / PID.c / CAN.c / Tick.c / uart.c / GPIO.c` 加入 `user/infantry` 分组，并从分组中移除底库 `delay.c`；
 3. 确认包含路径中 `user/infantry` 优先，使用 ARMCC 5.06u6 编译，0 Error 0 Warning；
 4. 下载后复位：VOFA+ 选串口 115200 / FireWater，先看到 `BOOT OK`，随后 `tar/fb/cur` 按 20 ms 刷新。
