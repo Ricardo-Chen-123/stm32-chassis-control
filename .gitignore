@@ -1,0 +1,22 @@
+# Keil / MDK build artifacts
+mdk/Objects/
+mdk/Listing/
+mdk/DebugConfig/
+mdk/*.uvguix.*
+mdk/*.uvoptx
+mdk/*.map
+mdk/*.lst
+mdk/*.axf
+mdk/*.hex
+mdk/*.bin
+mdk/JLinkLog.txt
+mdk/*.scvd
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.bak
+*.orig
+*~
