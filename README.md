@@ -1,8 +1,8 @@
 # STM32F427 麦轮底盘电控（自写控制链路）
 
-基于 RoboMaster 社团训练工程模板，从零手写的四轮麦轮底盘控制代码：DBUS 遥控器接收 → 麦轮逆解 → 四路速度环 PI → CAN 电流指令，带断联保护、三层限幅和 VOFA+ 波形调试。
+基于 RoboVigor 战队 RoboMaster 训练工程模板，从零手写的四轮麦轮底盘控制代码：DBUS 遥控器接收 → 麦轮逆解 → 四路速度环 PI → CAN 电流指令，带断联保护、三层限幅和 VOFA+ 波形调试。
 
-> 说明：本仓库**只包含本人编写的应用层代码**（`user/infantry/`），不含社团提供的基础库（StdPeriph 库、`config.h` / `handle.h` / `protocol.h`、FreeRTOS 等）。代码为训练工程中实际运行的版本，编译需放回原模板工程的 `template/user/infantry/` 目录并加入 Keil 工程。
+> 说明：本仓库**只包含本人编写的应用层代码**（`user/infantry/`），不含战队提供的基础库（StdPeriph 库、`config.h` / `handle.h` / `protocol.h`、FreeRTOS 等）。代码为训练工程中实际运行的版本，编译需放回原模板工程的 `template/user/infantry/` 目录并加入 Keil 工程。
 
 ## 控制链路
 
