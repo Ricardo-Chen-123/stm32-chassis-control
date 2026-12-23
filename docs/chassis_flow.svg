@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="440" viewBox="0 0 1300 440">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker>
+</defs>
+<rect width="1300" height="440" fill="#ffffff"/>
+<rect x="12" y="42" width="1276" height="130" rx="14" fill="#f8faff" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="32" y="64" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#1e293b">STM32F427 · user/infantry（自写应用层）</text>
+<rect x="26" y="76" width="156" height="84" rx="9" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.8"/>
+<text x="104.0" y="104" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="14.0" font-weight="600" fill="#0f172a">遥控器 DBUS</text>
+<text x="104.0" y="130" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="11.5" fill="#334155">100 kbps / 18 B 帧</text>
+<rect x="208" y="76" width="156" height="84" rx="9" fill="#e0efff" stroke="#3b82f6" stroke-width="1.8"/>
+<text x="286.0" y="104" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="14.0" font-weight="600" fill="#0f172a">DBUS.c</text>
+<text x="286.0" y="125" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="11.5" fill="#334155">USART1 + DMA</text>
+<text x="286.0" y="142" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="11.5" fill="#334155">IDLE 中断解包</text>
+<rect x="390" y="76" width="156" height="84" rx="9" fill="#e0efff" stroke="#3b82f6" stroke-width="1.8"/>
+<text x="468.0" y="104" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="13.0" font-weight="600" fill="#0f172a">DBUS_GetVelocity</text>
+<text x="468.0" y="125" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="11.5" fill="#334155">归一化 / 死区</text>
+<text x="468.0" y="142" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="11.5" fill="#334155">断联保护 / 斜推限幅</text>
+<rect x="572" y="76" width="156" height="84" rx="9" fill="#e0efff" stroke="#3b82f6" stroke-width="1.8"/>
+<text x="650.0" y="104" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="12.0" font-weight="600" fill="#0f172a">Chassis_Solve_Speed</text>
+<text x="650.0" y="130" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="11.5" fill="#334155">麦轮逆解 v0 .. v3</text>
+<rect x="754" y="76" width="156" height="84" rx="9" fill="#e0efff" stroke="#3b82f6" stroke-width="1.8"/>
+<text x="832.0" y="104" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="13.0" font-weight="600" fill="#0f172a">Motor_Set_Speed</text>
+<text x="832.0" y="125" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="11.5" fill="#334155">m/s → rpm</text>
+<text x="832.0" y="142" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="11.5" fill="#334155">限速 · PI · 限幅</text>
+<rect x="936" y="76" width="156" height="84" rx="9" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+<text x="1014.0" y="104" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="14.0" font-weight="600" fill="#0f172a">CAN.c</text>
+<text x="1014.0" y="125" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="11.5" fill="#334155">CAN1 0x200</text>
+<text x="1014.0" y="142" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="11.5" fill="#334155">四路电流指令</text>
+<rect x="1118" y="76" width="156" height="84" rx="9" fill="#fff7ed" stroke="#f59e0b" stroke-width="1.8"/>
+<text x="1196.0" y="104" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="14.0" font-weight="600" fill="#0f172a">4 × C620 电调</text>
+<text x="1196.0" y="125" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="11.5" fill="#334155">M3508 电机</text>
+<text x="1196.0" y="142" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="11.5" fill="#334155">执行层</text>
+<path d="M184,118.0 L205,118.0" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M366,118.0 L387,118.0" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M548,118.0 L569,118.0" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M730,118.0 L751,118.0" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M912,118.0 L933,118.0" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1094,118.0 L1115,118.0" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1196,160 L1196,236 L1014,236 L1014,163" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#ar)"/>
+<text x="1105" y="228" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="12.0" fill="#475569">0x201~0x204 回传 rpm / 电流</text>
+<path d="M962,160 L962,276 L832,276 L832,163" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#ar)"/>
+<text x="897" y="268" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="12.0" fill="#475569">motor_rpm[4]</text>
+<rect x="660" y="336" width="260" height="76" rx="9" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.8"/>
+<text x="790.0" y="364" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="14.0" font-weight="600" fill="#0f172a">USART2 115200</text>
+<text x="790.0" y="385" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="11.5" fill="#334155">VOFA+ FireWater</text>
+<text x="790.0" y="402" text-anchor="middle" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="11.5" fill="#334155">Motor_Debug 上报</text>
+<path d="M790,160 L790,334" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#ar)"/>
+<text x="772" y="304" text-anchor="end" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="12.0" fill="#475569">Motor_Debug: tar / fb / cur</text>
+</svg>
