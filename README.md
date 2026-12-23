@@ -6,18 +6,9 @@
 
 ## 控制链路
 
-```mermaid
-flowchart LR
-    RC["遥控器 DBUS<br/>100 kbps / 18 B 每帧"] --> DBUS["DBUS.c<br/>USART1 + DMA + IDLE 中断解包"]
-    DBUS --> NORM["DBUS_GetVelocity<br/>归一化 / 死区 / 断联保护 / 斜推限幅"]
-    NORM --> SOLVE["Chassis_Solve_Speed<br/>麦轮逆解 v0..v3"]
-    SOLVE --> MOTOR["Motor_Set_Speed<br/>m/s → rpm / 限速 / PI / 限幅"]
-    MOTOR --> CAN["CAN.c<br/>CAN1 0x200 四路电流"]
-    CAN --> ESC["4 × C620 电调 + M3508 电机"]
-    ESC -- "0x201~0x204 回传 rpm / 电流" --> CAN
-    CAN -- "motor_rpm[4]" --> MOTOR
-    MOTOR -- "Motor_Debug: tar / fb / cur" --> UART["USART2 115200<br/>VOFA+ FireWater"]
-```
+<p align="center">
+  <img src="docs/chassis_flow.png" alt="控制链路：DBUS → 麦轮逆解 → 速度环 PI → CAN" width="920">
+</p>
 
 主循环（`main.c`）每 ~1 ms 跑一次：
 
